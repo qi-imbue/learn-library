@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="-apple-system, system-ui, sans-serif" font-size="13">
+<text x="20" y="22" font-weight="700" font-size="14" fill="#1f2328">A data root on disk</text>
+<g font-family="ui-monospace, Menlo, monospace" fill="#1f2328">
+<text x="30" y="52">~/dl-demo/root/</text>
+<text x="50" y="78">config.toml</text>
+<text x="50" y="104">system/</text>
+<text x="70" y="128">bin/</text>
+<text x="70" y="152">supervisor.sqlite</text>
+<text x="70" y="176">runs/runs.sqlite</text>
+<text x="50" y="202">notes/copy/</text>
+<text x="50" y="226">notes/count/</text>
+</g>
+<g fill="#5b6370">
+<text x="260" y="78">the pipeline: groups, steps, programs</text>
+<text x="260" y="128">your own programs, on every step's PATH</text>
+<text x="260" y="152">requests, jobs, each step's state</text>
+<text x="260" y="176">every log line and metric</text>
+<text x="260" y="202">written only by step notes/copy</text>
+<text x="260" y="226">written only by step notes/count</text>
+</g>
+</svg>

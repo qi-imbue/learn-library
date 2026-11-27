@@ -1,0 +1,345 @@
+{
+  "title": "The Datalib Step Protocol",
+  "subtitle": "Shell, Python and Rust steps, and datalib-step, in one datalib-pipeline DAG",
+  "dateCreated": "2026-11-27",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "What a step is"
+    },
+    {
+      "caption": "Setting up a data root"
+    },
+    {
+      "caption": "The first step: shell"
+    },
+    {
+      "caption": "Check, sync, status"
+    },
+    {
+      "caption": "What a step receives"
+    },
+    {
+      "caption": "The three rules"
+    },
+    {
+      "caption": "The outcome line"
+    },
+    {
+      "caption": "The second step: Python"
+    },
+    {
+      "caption": "Inputs and params"
+    },
+    {
+      "caption": "When a step runs again"
+    },
+    {
+      "caption": "The third step: Rust"
+    },
+    {
+      "caption": "Building and wiring it"
+    },
+    {
+      "caption": "The pipeline so far"
+    },
+    {
+      "caption": "Files or pinned reads"
+    },
+    {
+      "caption": "Streaming: checkpoints"
+    },
+    {
+      "caption": "stdout events"
+    },
+    {
+      "caption": "Problems"
+    },
+    {
+      "caption": "Failure kinds and retries"
+    },
+    {
+      "caption": "stderr and the run store"
+    },
+    {
+      "caption": "Stopping cleanly"
+    },
+    {
+      "caption": "Verbs"
+    },
+    {
+      "caption": "Check"
+    },
+    {
+      "caption": "Reset"
+    },
+    {
+      "caption": "Prepare at every start"
+    },
+    {
+      "caption": "Compact and collect"
+    },
+    {
+      "caption": "Probe: not a step"
+    },
+    {
+      "caption": "Adding a datalib-step source"
+    },
+    {
+      "caption": "What --append wrote"
+    },
+    {
+      "caption": "A custom step reading the download"
+    },
+    {
+      "caption": "The whole pipeline"
+    },
+    {
+      "caption": "Appendix: count-words, 1"
+    },
+    {
+      "caption": "Appendix: count-words, 2"
+    },
+    {
+      "caption": "Appendix: the config, 1"
+    },
+    {
+      "caption": "Appendix: the config, 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-a-step-is",
+      "title": "What a step is",
+      "level": 1,
+      "file": "sections/what-a-step-is.md"
+    },
+    {
+      "id": "setup",
+      "title": "Setting up",
+      "level": 2,
+      "file": "sections/setup.md"
+    },
+    {
+      "id": "first-step",
+      "title": "The first step, in shell",
+      "level": 3,
+      "file": "sections/first-step.md"
+    },
+    {
+      "id": "cli",
+      "title": "Check, sync, status",
+      "level": 4,
+      "file": "sections/cli.md"
+    },
+    {
+      "id": "receives",
+      "title": "What a step receives",
+      "level": 5,
+      "file": "sections/receives.md"
+    },
+    {
+      "id": "rules",
+      "title": "The three rules",
+      "level": 6,
+      "file": "sections/rules.md"
+    },
+    {
+      "id": "outcome",
+      "title": "The outcome line",
+      "level": 7,
+      "file": "sections/outcome.md"
+    },
+    {
+      "id": "python",
+      "title": "The second step, in Python",
+      "level": 8,
+      "file": "sections/python.md"
+    },
+    {
+      "id": "python-config",
+      "title": "Wiring the Python step",
+      "level": 9,
+      "file": "sections/python-config.md"
+    },
+    {
+      "id": "staleness",
+      "title": "When a step runs again",
+      "level": 10,
+      "file": "sections/staleness.md"
+    },
+    {
+      "id": "rust",
+      "title": "The third step, in Rust",
+      "level": 11,
+      "file": "sections/rust.md"
+    },
+    {
+      "id": "rust-config",
+      "title": "Wiring the Rust step",
+      "level": 12,
+      "file": "sections/rust-config.md"
+    },
+    {
+      "id": "three",
+      "title": "The pipeline so far",
+      "level": 13,
+      "file": "sections/three.md"
+    },
+    {
+      "id": "reads",
+      "title": "Reading inputs: files or pinned",
+      "level": 14,
+      "file": "sections/reads.md"
+    },
+    {
+      "id": "streaming",
+      "title": "Streaming: checkpoints",
+      "level": 15,
+      "file": "sections/streaming.md"
+    },
+    {
+      "id": "events",
+      "title": "stdout events",
+      "level": 16,
+      "file": "sections/events.md"
+    },
+    {
+      "id": "problems",
+      "title": "Problems",
+      "level": 17,
+      "file": "sections/problems.md"
+    },
+    {
+      "id": "failures",
+      "title": "Failure kinds",
+      "level": 18,
+      "file": "sections/failures.md"
+    },
+    {
+      "id": "logs",
+      "title": "stderr and the run store",
+      "level": 19,
+      "file": "sections/logs.md"
+    },
+    {
+      "id": "stopping",
+      "title": "Stopping cleanly",
+      "level": 20,
+      "file": "sections/stopping.md"
+    },
+    {
+      "id": "verbs",
+      "title": "Verbs",
+      "level": 21,
+      "file": "sections/verbs.md"
+    },
+    {
+      "id": "check",
+      "title": "Check",
+      "level": 22,
+      "file": "sections/check.md"
+    },
+    {
+      "id": "reset",
+      "title": "Reset",
+      "level": 23,
+      "file": "sections/reset.md"
+    },
+    {
+      "id": "prepare",
+      "title": "Prepare",
+      "level": 24,
+      "file": "sections/prepare.md"
+    },
+    {
+      "id": "compact",
+      "title": "Compact and collect",
+      "level": 25,
+      "file": "sections/compact.md",
+      "additionalReading": true
+    },
+    {
+      "id": "probe",
+      "title": "Probe",
+      "level": 26,
+      "file": "sections/probe.md",
+      "additionalReading": true
+    },
+    {
+      "id": "datalib-step",
+      "title": "Adding a datalib-step source",
+      "level": 27,
+      "file": "sections/datalib-step.md"
+    },
+    {
+      "id": "what-appended",
+      "title": "What --append wrote",
+      "level": 28,
+      "file": "sections/what-appended.md"
+    },
+    {
+      "id": "reader",
+      "title": "A Python step on the download",
+      "level": 29,
+      "file": "sections/reader.md"
+    },
+    {
+      "id": "whole",
+      "title": "The whole pipeline",
+      "level": 30,
+      "file": "sections/whole.md"
+    },
+    {
+      "id": "final-count",
+      "title": "Appendix: count-words in full, part 1",
+      "level": 31,
+      "file": "sections/final-count.md",
+      "additionalReading": true
+    },
+    {
+      "id": "final-count-2",
+      "title": "Appendix: count-words in full, part 2",
+      "level": 32,
+      "file": "sections/final-count-2.md",
+      "additionalReading": true
+    },
+    {
+      "id": "final-config",
+      "title": "Appendix: the custom steps' config, part 1",
+      "level": 33,
+      "file": "sections/final-config.md",
+      "additionalReading": true
+    },
+    {
+      "id": "final-config-2",
+      "title": "Appendix: the custom steps' config, part 2",
+      "level": 34,
+      "file": "sections/final-config-2.md",
+      "additionalReading": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "readme",
+      "title": "The runner's README (datalib/backend/dag/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/README.md"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    }
+  ]
+}
