@@ -12,4 +12,4 @@ The main variables: [[cite:protocol]]
 | `DATALIB_DAG_PARAMS` | its `params` table, as JSON |
 | `DATALIB_DAG_INPUTS` | its input trees, one per line |
 | `DATALIB_DAG_CHANGED_INPUTS` | the inputs that moved since its last success |
-| `DATALIB_DAG_NOW` | the time to stamp with, shared by the whole sync |
+| `DATALIB_DAG_NOW` | when the sync it serves was asked for: stamp with this |

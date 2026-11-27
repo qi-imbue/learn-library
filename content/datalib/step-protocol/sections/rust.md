@@ -23,3 +23,5 @@ fn main() {
 ```
 
 The version is an FNV-1a hash of the report, so it changes exactly when the report does.
+
+Inside the Datalib repo, a Rust step can use the `datalib_step_protocol` crate for the variables, the verb and every line it prints (#2084). It has no `Cargo.toml` yet, so this example sticks to the standard library.

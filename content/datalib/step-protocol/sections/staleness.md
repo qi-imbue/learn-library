@@ -1,14 +1,14 @@
 Sync twice, then edit a note and sync again:
 
 ```text
-notes/copy      Succeeded { changed: 1 }
-notes/count     Succeeded { changed: 1 }
+notes/copy      succeeded, output unchanged
+notes/count     succeeded, changed its output
 ---
-notes/copy      Succeeded { changed: 0 }
-notes/count     SkippedUpToDate
----              (after editing todo.md)
-notes/copy      Succeeded { changed: 1 }
-notes/count     Succeeded { changed: 1 }
+notes/copy      succeeded, output unchanged
+notes/count     skipped_up_to_date
+---             (after editing todo.md)
+notes/copy      succeeded, changed its output
+notes/count     succeeded, changed its output
 ```
 
 A step is **due** when one of these holds: [[cite:readme]]

@@ -1,4 +1,4 @@
-The sync printed `changed: 1` because `copy-notes` reported no **version**. A step reports one as its last stdout line. Add these two lines to the end of `copy-notes`:
+The sync printed `changed its output` because `copy-notes` reported no **version**. A step reports one as its last stdout line. Add these two lines to the end of `copy-notes`:
 
 ```sh
 version=$(cat "$out"/notes/*.md | shasum | cut -c1-16)

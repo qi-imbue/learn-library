@@ -8,9 +8,9 @@ Then in `config.toml`, change the new `path = "~/Documents/Notes"` to your notes
 
 ```text
 $ datalib-pipeline sync . markdown/ingest 2>/dev/null
-markdown/ingest                 Succeeded { changed: 1 }
-markdown/render_markdown        Succeeded { changed: 1 }
-unified_grid_and_search_index/… Succeeded { changed: 1 }
+markdown/ingest                 succeeded, changed its output
+markdown/render_markdown        succeeded, changed its output
+unified_grid_and_search_index/… succeeded, changed its output
 ```
 
 `--append` keeps the old file as `config.toml.<time>.bak`. [[cite:protocol]]

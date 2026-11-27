@@ -1,4 +1,4 @@
-Build the binaries from a Datalib checkout, and put them on `PATH`:
+Build the binaries from a Datalib checkout, and put them on `PATH`. This tutorial follows `main` with the runner redesign's last steps merged (#2081, #2085, #2090, #2091):
 
 ```sh
 bazelisk build //datalib/backend:bin
