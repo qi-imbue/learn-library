@@ -13,4 +13,4 @@ $ echo $?
 - A refusal points at the step's line, and the app won't save the config.
 - Likely mistakes that still run go in the outcome's `warnings` instead.
 
-`check` finds `count-words` in `system/bin/` as a sync does (#2081).
+`check` finds `count-words` in `system/bin/`, as a sync does.

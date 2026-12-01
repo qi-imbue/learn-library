@@ -16,7 +16,7 @@ verbs = ["prepare"]
 |---|---|
 | exits 0, reports nothing | nothing to do |
 | reports a new version | keeps the last success; readers become stale |
-| adds `"needs_rerun":true` | runs it again after the pass |
+| adds `"needs_rerun":true` | runs it again; the upgrade lasts until it has |
 | fails as `incompatible` | turns the step off |
 
-A step's `--prepare` waits for those upstream of it. Up to four run at once, beside ordinary runs. [[cite:readme]]
+A step's `--prepare` waits for those upstream of it, and up to four run at once. A step below one still preparing waits (`waiting_for: prepare`), and a sync asked for during the upgrade waits for it to end. [[cite:readme]]

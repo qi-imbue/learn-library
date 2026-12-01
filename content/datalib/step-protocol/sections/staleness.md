@@ -1,7 +1,7 @@
 Sync twice, then edit a note and sync again:
 
 ```text
-notes/copy      succeeded, output unchanged
+notes/copy      succeeded, changed its output
 notes/count     succeeded, changed its output
 ---
 notes/copy      succeeded, output unchanged
