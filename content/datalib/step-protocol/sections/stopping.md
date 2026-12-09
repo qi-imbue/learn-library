@@ -1,4 +1,4 @@
-`datalib-pipeline stop .` asks open syncs to stop. The runner sends **SIGINT** to each running step's process group, and SIGKILL fifteen seconds later. [[cite:protocol]]
+`datalib-pipeline stop . <request-id>` asks one sync request to stop; `status` prints each open request's id. The runner sends **SIGINT** to each running step's process group, and SIGKILL fifteen seconds later. [[cite:protocol]]
 
 A step should stop at its next consistent point, commit there, and exit 130. In Python:
 
