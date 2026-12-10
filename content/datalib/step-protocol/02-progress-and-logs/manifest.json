@@ -1,0 +1,249 @@
+{
+  "title": "Step protocol 2: progress, metrics and logs",
+  "subtitle": "What a step reports while it runs, and where the runner keeps it",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "Several repositories"
+    },
+    {
+      "caption": "Reading each one"
+    },
+    {
+      "caption": "progress_length, progress_inc"
+    },
+    {
+      "caption": "done_total and queued"
+    },
+    {
+      "caption": "queued, owed, ETA"
+    },
+    {
+      "caption": "Totals, not deltas"
+    },
+    {
+      "caption": "A total that falls"
+    },
+    {
+      "caption": "Naming a metric"
+    },
+    {
+      "caption": "Names the app reads"
+    },
+    {
+      "caption": "progress_message"
+    },
+    {
+      "caption": "log events"
+    },
+    {
+      "caption": "stderr"
+    },
+    {
+      "caption": "The error message"
+    },
+    {
+      "caption": "Structured lines"
+    },
+    {
+      "caption": "What one becomes"
+    },
+    {
+      "caption": "Flush every line"
+    },
+    {
+      "caption": "The run store"
+    },
+    {
+      "caption": "Reading its lines"
+    },
+    {
+      "caption": "Reading its metrics"
+    },
+    {
+      "caption": "The step so far"
+    }
+  ],
+  "sections": [
+    {
+      "id": "several-repos",
+      "title": "Several repositories",
+      "level": 1,
+      "file": "sections/several-repos.md"
+    },
+    {
+      "id": "read-each",
+      "title": "Reading each repository",
+      "level": 2,
+      "file": "sections/read-each.md"
+    },
+    {
+      "id": "progress-events",
+      "title": "progress_length and progress_inc",
+      "level": 3,
+      "file": "sections/progress-events.md"
+    },
+    {
+      "id": "done-and-queued",
+      "title": "What the runner makes of them",
+      "level": 4,
+      "file": "sections/done-and-queued.md"
+    },
+    {
+      "id": "queued-owed-eta",
+      "title": "queued, owed and the ETA",
+      "level": 5,
+      "file": "sections/queued-owed-eta.md"
+    },
+    {
+      "id": "totals",
+      "title": "Metrics are totals, not deltas",
+      "level": 6,
+      "file": "sections/totals.md"
+    },
+    {
+      "id": "total-falls",
+      "title": "A total that falls",
+      "level": 7,
+      "file": "sections/total-falls.md"
+    },
+    {
+      "id": "naming",
+      "title": "Naming a metric: counters and gauges",
+      "level": 8,
+      "file": "sections/naming.md"
+    },
+    {
+      "id": "app-names",
+      "title": "Names the app reads: items, documents, problems",
+      "level": 9,
+      "file": "sections/app-names.md"
+    },
+    {
+      "id": "progress-message",
+      "title": "progress_message: what the step is doing",
+      "level": 10,
+      "file": "sections/progress-message.md"
+    },
+    {
+      "id": "log-events",
+      "title": "log events",
+      "level": 11,
+      "file": "sections/log-events.md"
+    },
+    {
+      "id": "stderr",
+      "title": "stderr is a log too",
+      "level": 12,
+      "file": "sections/stderr.md"
+    },
+    {
+      "id": "error-message",
+      "title": "The error message a failure shows",
+      "level": 13,
+      "file": "sections/error-message.md"
+    },
+    {
+      "id": "tracing-json",
+      "title": "Structured tracing-JSON lines",
+      "level": 14,
+      "file": "sections/tracing-json.md"
+    },
+    {
+      "id": "tracing-row",
+      "title": "What a structured line becomes",
+      "level": 15,
+      "file": "sections/tracing-row.md"
+    },
+    {
+      "id": "flush",
+      "title": "Flush on every line",
+      "level": 16,
+      "file": "sections/flush.md"
+    },
+    {
+      "id": "run-store",
+      "title": "The run store",
+      "level": 17,
+      "file": "sections/run-store.md"
+    },
+    {
+      "id": "query-log",
+      "title": "Reading a step's lines",
+      "level": 18,
+      "file": "sections/query-log.md"
+    },
+    {
+      "id": "query-metrics",
+      "title": "Reading a step's metrics",
+      "level": 19,
+      "file": "sections/query-metrics.md"
+    },
+    {
+      "id": "so-far",
+      "title": "The step so far",
+      "level": 20,
+      "file": "sections/so-far.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "logging",
+      "title": "Logging: one store, every process (docs/dev/logging.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/logging.md"
+    },
+    {
+      "id": "runs_sink",
+      "title": "The runner's writer of the run store (datalib/backend/dag/src/runs_sink.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/runs_sink.rs"
+    },
+    {
+      "id": "subprocess",
+      "title": "How the runner reads a step's pipes (datalib/backend/dag/src/subprocess.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/subprocess.rs"
+    },
+    {
+      "id": "queue",
+      "title": "The Manage screen's Queue and ETA (datalib/backend/http/src/manage/queue.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/http/src/manage/queue.rs"
+    },
+    {
+      "id": "manage",
+      "title": "The Manage screen's rows (datalib/backend/http/src/manage/mod.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/http/src/manage/mod.rs"
+    },
+    {
+      "id": "toml",
+      "title": "TOML v1.0.0: strings",
+      "publisher": "toml.io",
+      "url": "https://toml.io/en/v1.0.0#string"
+    },
+    {
+      "id": "prometheus",
+      "title": "Metric and label naming",
+      "publisher": "Prometheus",
+      "url": "https://prometheus.io/docs/practices/naming/"
+    },
+    {
+      "id": "prometheus-overview",
+      "title": "Prometheus overview",
+      "publisher": "Prometheus",
+      "url": "https://prometheus.io/docs/introduction/overview/"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "title": "Step protocol 7: reading while the producer writes",
+  "subtitle": "A backlink index over a notes folder: pinned reads, diffs, checkpoints and streaming",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "The motivation"
+    },
+    {
+      "caption": "examples --append"
+    },
+    {
+      "caption": "What it wrote"
+    },
+    {
+      "caption": "The raw store"
+    },
+    {
+      "caption": "imbue-datalib-reader"
+    },
+    {
+      "caption": "Its tables"
+    },
+    {
+      "caption": "Finding links"
+    },
+    {
+      "caption": "Reading and writing"
+    },
+    {
+      "caption": "Its config entry"
+    },
+    {
+      "caption": "reads = \"files\""
+    },
+    {
+      "caption": "What it costs"
+    },
+    {
+      "caption": "reads = \"pinned\""
+    },
+    {
+      "caption": "Side by side"
+    },
+    {
+      "caption": "DATALIB_READS"
+    },
+    {
+      "caption": "Reading at a commit"
+    },
+    {
+      "caption": "CHANGED_INPUTS"
+    },
+    {
+      "caption": "dolt_diff"
+    },
+    {
+      "caption": "Reading what moved"
+    },
+    {
+      "caption": "How it decides"
+    },
+    {
+      "caption": "An edit and a delete"
+    },
+    {
+      "caption": "Checkpoints"
+    },
+    {
+      "caption": "streams_output"
+    },
+    {
+      "caption": "A streaming producer"
+    },
+    {
+      "caption": "What it does"
+    },
+    {
+      "caption": "Starting on each seal"
+    },
+    {
+      "caption": "after_inputs_settle"
+    },
+    {
+      "caption": "Seal by seal, or once"
+    },
+    {
+      "caption": "The read metric"
+    },
+    {
+      "caption": "The queue, measured"
+    },
+    {
+      "caption": "The config so far"
+    },
+    {
+      "caption": "Summary"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why read while the producer writes",
+      "level": 1,
+      "file": "sections/why.md"
+    },
+    {
+      "id": "add-source",
+      "title": "Adding the Markdown source",
+      "level": 2,
+      "file": "sections/add-source.md"
+    },
+    {
+      "id": "what-it-wrote",
+      "title": "What --append wrote",
+      "level": 3,
+      "file": "sections/what-it-wrote.md"
+    },
+    {
+      "id": "first-sync",
+      "title": "Its first sync: the raw store",
+      "level": 4,
+      "file": "sections/first-sync.md"
+    },
+    {
+      "id": "reader",
+      "title": "A Python reader for the store",
+      "level": 5,
+      "file": "sections/reader.md"
+    },
+    {
+      "id": "tables",
+      "title": "What the raw store holds",
+      "level": 6,
+      "file": "sections/tables.md"
+    },
+    {
+      "id": "consumer-1",
+      "title": "The backlink step: finding links",
+      "level": 7,
+      "file": "sections/consumer-1.md"
+    },
+    {
+      "id": "consumer-2",
+      "title": "Reading the store, writing the index",
+      "level": 8,
+      "file": "sections/consumer-2.md"
+    },
+    {
+      "id": "consumer-config",
+      "title": "Its config entry",
+      "level": 9,
+      "file": "sections/consumer-config.md"
+    },
+    {
+      "id": "reads-files",
+      "title": "reads = \"files\": what it guarantees",
+      "level": 10,
+      "file": "sections/reads-files.md"
+    },
+    {
+      "id": "files-cost",
+      "title": "What \"files\" costs",
+      "level": 11,
+      "file": "sections/files-cost.md"
+    },
+    {
+      "id": "reads-pinned",
+      "title": "reads = \"pinned\"",
+      "level": 12,
+      "file": "sections/reads-pinned.md"
+    },
+    {
+      "id": "side-by-side",
+      "title": "files and pinned, side by side",
+      "level": 13,
+      "file": "sections/side-by-side.md"
+    },
+    {
+      "id": "datalib-reads",
+      "title": "DATALIB_READS",
+      "level": 14,
+      "file": "sections/datalib-reads.md"
+    },
+    {
+      "id": "at-commit",
+      "title": "Opening the store at a commit",
+      "level": 15,
+      "file": "sections/at-commit.md"
+    },
+    {
+      "id": "changed-inputs",
+      "title": "DATALIB_DAG_CHANGED_INPUTS",
+      "level": 16,
+      "file": "sections/changed-inputs.md"
+    },
+    {
+      "id": "dolt-diff",
+      "title": "What moved: dolt_diff",
+      "level": 17,
+      "file": "sections/dolt-diff.md"
+    },
+    {
+      "id": "incremental-code",
+      "title": "Reading only what moved",
+      "level": 18,
+      "file": "sections/incremental-code.md"
+    },
+    {
+      "id": "incremental-how",
+      "title": "How it decides what to read",
+      "level": 19,
+      "file": "sections/incremental-how.md"
+    },
+    {
+      "id": "incremental-run",
+      "title": "An edit and a delete",
+      "level": 20,
+      "file": "sections/incremental-run.md"
+    },
+    {
+      "id": "checkpoint",
+      "title": "Checkpoints",
+      "level": 21,
+      "file": "sections/checkpoint.md"
+    },
+    {
+      "id": "streams-output",
+      "title": "streams_output",
+      "level": 22,
+      "file": "sections/streams-output.md"
+    },
+    {
+      "id": "stand-in",
+      "title": "A producer that streams",
+      "level": 23,
+      "file": "sections/stand-in.md"
+    },
+    {
+      "id": "stand-in-2",
+      "title": "What the producer does",
+      "level": 24,
+      "file": "sections/stand-in-2.md"
+    },
+    {
+      "id": "streaming-run",
+      "title": "The consumer starts on each seal",
+      "level": 25,
+      "file": "sections/streaming-run.md"
+    },
+    {
+      "id": "after-settle",
+      "title": "start = \"after_inputs_settle\"",
+      "level": 26,
+      "file": "sections/after-settle.md"
+    },
+    {
+      "id": "streaming-timeline",
+      "title": "Each seal, or once at the end",
+      "level": 27,
+      "file": "sections/streaming-timeline.md"
+    },
+    {
+      "id": "queue",
+      "title": "The consumer's queue and the read metric",
+      "level": 28,
+      "file": "sections/queue.md"
+    },
+    {
+      "id": "queue-run",
+      "title": "The queue, measured",
+      "level": 29,
+      "file": "sections/queue-run.md"
+    },
+    {
+      "id": "so-far",
+      "title": "The config so far",
+      "level": 30,
+      "file": "sections/so-far.md"
+    },
+    {
+      "id": "summary",
+      "title": "What decides when a consumer runs",
+      "level": 31,
+      "file": "sections/summary.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "readme",
+      "title": "The runner's README (datalib/backend/dag/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/README.md"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    },
+    {
+      "id": "append",
+      "title": "datalib-step examples --append (datalib/backend/datalib_step/src/append.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/datalib_step/src/append.rs"
+    },
+    {
+      "id": "rawstores",
+      "title": "Reading the raw stores (docs/user/raw_stores.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/user/raw_stores.md"
+    },
+    {
+      "id": "doltlite",
+      "title": "Doltlite: looking inside a store (docs/dev/doltlite.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/doltlite.md"
+    },
+    {
+      "id": "reader",
+      "title": "imbue-datalib-reader (datalib/reader/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/reader/README.md"
+    }
+  ]
+}

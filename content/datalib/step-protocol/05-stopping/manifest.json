@@ -1,0 +1,222 @@
+{
+  "title": "Step protocol 5: stopping cleanly",
+  "subtitle": "A long step that keeps its work when someone presses Stop",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "When someone presses Stop"
+    },
+    {
+      "caption": "A step that takes minutes"
+    },
+    {
+      "caption": "The program"
+    },
+    {
+      "caption": "Its loop, in batches"
+    },
+    {
+      "caption": "Its config entry"
+    },
+    {
+      "caption": "What a stop sends"
+    },
+    {
+      "caption": "A step that does nothing"
+    },
+    {
+      "caption": "A flag, set by the handler"
+    },
+    {
+      "caption": "Stop at a consistent point"
+    },
+    {
+      "caption": "cancelled and exit 130"
+    },
+    {
+      "caption": "Stopping it again"
+    },
+    {
+      "caption": "Your children get it too"
+    },
+    {
+      "caption": "kill(0, SIGINT)"
+    },
+    {
+      "caption": "fd 3: the runner is gone"
+    },
+    {
+      "caption": "Killing the runner"
+    },
+    {
+      "caption": "datalib-pipeline stop"
+    },
+    {
+      "caption": "Ctrl-C on sync"
+    },
+    {
+      "caption": "What the runner records"
+    },
+    {
+      "caption": "The whole sequence"
+    }
+  ],
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "When someone presses Stop",
+      "level": 1,
+      "file": "sections/motivation.md"
+    },
+    {
+      "id": "new-step",
+      "title": "A step that takes minutes",
+      "level": 2,
+      "file": "sections/new-step.md"
+    },
+    {
+      "id": "program",
+      "title": "The program",
+      "level": 3,
+      "file": "sections/program.md"
+    },
+    {
+      "id": "loop",
+      "title": "Its loop, in batches",
+      "level": 4,
+      "file": "sections/loop.md"
+    },
+    {
+      "id": "config",
+      "title": "Its config entry",
+      "level": 5,
+      "file": "sections/config.md"
+    },
+    {
+      "id": "sends",
+      "title": "What a stop sends: SIGINT, then SIGKILL",
+      "level": 6,
+      "file": "sections/sends.md"
+    },
+    {
+      "id": "naive",
+      "title": "A step that does nothing about it",
+      "level": 7,
+      "file": "sections/naive.md"
+    },
+    {
+      "id": "handler",
+      "title": "A flag, set by the signal handler",
+      "level": 8,
+      "file": "sections/handler.md"
+    },
+    {
+      "id": "consistent",
+      "title": "Stop at the next consistent point",
+      "level": 9,
+      "file": "sections/consistent.md"
+    },
+    {
+      "id": "cancelled",
+      "title": "cancelled, and exit status 130",
+      "level": 10,
+      "file": "sections/cancelled.md"
+    },
+    {
+      "id": "cancelled-run",
+      "title": "Stopping it again",
+      "level": 11,
+      "file": "sections/cancelled-run.md"
+    },
+    {
+      "id": "children",
+      "title": "Your child processes get the SIGINT too",
+      "level": 12,
+      "file": "sections/children.md"
+    },
+    {
+      "id": "kill0",
+      "title": "Stopping yourself and your children",
+      "level": 13,
+      "file": "sections/kill0.md"
+    },
+    {
+      "id": "fd3",
+      "title": "fd 3: noticing that the runner is gone",
+      "level": 14,
+      "file": "sections/fd3.md"
+    },
+    {
+      "id": "fd3-run",
+      "title": "Killing the runner",
+      "level": 15,
+      "file": "sections/fd3-run.md"
+    },
+    {
+      "id": "stop-cli",
+      "title": "Trying it with datalib-pipeline stop",
+      "level": 16,
+      "file": "sections/stop-cli.md"
+    },
+    {
+      "id": "ctrlc",
+      "title": "Ctrl-C on sync, once and twice",
+      "level": 17,
+      "file": "sections/ctrlc.md"
+    },
+    {
+      "id": "record",
+      "title": "What the runner records for a stop",
+      "level": 18,
+      "file": "sections/record.md"
+    },
+    {
+      "id": "summary",
+      "title": "The whole sequence",
+      "level": 19,
+      "file": "sections/summary.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "readme",
+      "title": "The runner's README (datalib/backend/dag/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/README.md"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    },
+    {
+      "id": "outcome",
+      "title": "The outcome line and FailureKind (datalib/backend/step_protocol/src/outcome.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/step_protocol/src/outcome.rs"
+    },
+    {
+      "id": "subprocess",
+      "title": "How the runner runs and stops a step (datalib/backend/dag/src/subprocess.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/subprocess.rs"
+    },
+    {
+      "id": "pipelinebin",
+      "title": "datalib-pipeline's signal handling (datalib/backend/dag/src/bin/datalib_pipeline.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/bin/datalib_pipeline.rs"
+    }
+  ]
+}

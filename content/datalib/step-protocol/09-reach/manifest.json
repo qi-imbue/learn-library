@@ -1,0 +1,242 @@
+{
+  "title": "Step protocol 9: what a step may reach",
+  "subtitle": "Holding a step off the network, and handing it exactly the variables it needs",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "What a step may reach"
+    },
+    {
+      "caption": "A stand-in API"
+    },
+    {
+      "caption": "network = \"none\""
+    },
+    {
+      "caption": "A refused connection"
+    },
+    {
+      "caption": "The error row"
+    },
+    {
+      "caption": "How the hold works"
+    },
+    {
+      "caption": "Which refusals get a row"
+    },
+    {
+      "caption": "The default"
+    },
+    {
+      "caption": "What a step's env holds"
+    },
+    {
+      "caption": "Where they come from"
+    },
+    {
+      "caption": "A step that needs a token"
+    },
+    {
+      "caption": "_env_var keys in params"
+    },
+    {
+      "caption": "DATALIB_CHILD_ENV"
+    },
+    {
+      "caption": "[env] and env"
+    },
+    {
+      "caption": "Which value wins"
+    },
+    {
+      "caption": "TMPDIR"
+    },
+    {
+      "caption": "needs_file"
+    },
+    {
+      "caption": "Downloading the file"
+    },
+    {
+      "caption": "What this chapter added"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "title": "What a step may reach",
+      "level": 1,
+      "file": "sections/why.md"
+    },
+    {
+      "id": "server",
+      "title": "A stand-in API on this machine",
+      "file": "sections/server.md",
+      "level": 2
+    },
+    {
+      "id": "none",
+      "title": "Holding a step off the network",
+      "level": 3,
+      "file": "sections/none.md"
+    },
+    {
+      "id": "refused",
+      "title": "A refused connection",
+      "level": 4,
+      "file": "sections/refused.md"
+    },
+    {
+      "id": "report",
+      "title": "What the runner records",
+      "level": 5,
+      "file": "sections/report.md"
+    },
+    {
+      "id": "how",
+      "title": "How the runner holds a step",
+      "level": 6,
+      "file": "sections/how.md"
+    },
+    {
+      "id": "which-reported",
+      "title": "Which refusals get a row",
+      "level": 7,
+      "file": "sections/which-reported.md"
+    },
+    {
+      "id": "default",
+      "title": "Left out, network is \"any\"",
+      "level": 8,
+      "file": "sections/default.md"
+    },
+    {
+      "id": "env",
+      "title": "Which variables reach a step",
+      "level": 9,
+      "file": "sections/env.md"
+    },
+    {
+      "id": "env-list",
+      "title": "Where those variables come from",
+      "level": 10,
+      "file": "sections/env-list.md"
+    },
+    {
+      "id": "api",
+      "title": "A step that needs a token",
+      "file": "sections/api.md",
+      "level": 11
+    },
+    {
+      "id": "env-var",
+      "title": "Naming the variable: _env_var",
+      "level": 12,
+      "file": "sections/env-var.md"
+    },
+    {
+      "id": "child-env",
+      "title": "DATALIB_CHILD_ENV",
+      "level": 13,
+      "file": "sections/child-env.md"
+    },
+    {
+      "id": "env-table",
+      "title": "[env] and a step's env",
+      "level": 14,
+      "file": "sections/env-table.md"
+    },
+    {
+      "id": "precedence",
+      "title": "Which value wins",
+      "level": 15,
+      "file": "sections/precedence.md"
+    },
+    {
+      "id": "tmpdir",
+      "title": "Temp files: TMPDIR",
+      "level": 16,
+      "file": "sections/tmpdir.md"
+    },
+    {
+      "id": "needs-file",
+      "title": "A pinned file with no network: needs_file",
+      "level": 17,
+      "file": "sections/needs-file.md",
+      "additionalReading": true
+    },
+    {
+      "id": "needs-file-2",
+      "title": "What the runner does with needs_file",
+      "level": 18,
+      "file": "sections/needs-file-2.md",
+      "additionalReading": true
+    },
+    {
+      "id": "so-far",
+      "title": "What this chapter added",
+      "level": 19,
+      "file": "sections/so-far.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "configmodel",
+      "title": "The config model, § What a step may reach: network (docs/dev/config_model.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/config_model.md"
+    },
+    {
+      "id": "sandbox",
+      "title": "How a step is held off the network (datalib/backend/step_sandbox/src/lib.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/step_sandbox/src/lib.rs"
+    },
+    {
+      "id": "configlib",
+      "title": "The Network setting and its default (datalib/backend/config/src/lib.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/config/src/lib.rs"
+    },
+    {
+      "id": "starter",
+      "title": "The config datalib-pipeline init writes (datalib/backend/dag/src/starter.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/starter.rs"
+    },
+    {
+      "id": "env",
+      "title": "What a child is handed of its parent's environment (datalib/backend/env/src/lib.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/env/src/lib.rs"
+    },
+    {
+      "id": "subprocess",
+      "title": "How the runner starts a step (datalib/backend/dag/src/subprocess.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/subprocess.rs"
+    },
+    {
+      "id": "host",
+      "title": "The environment every step gets (datalib/backend/dag/src/supervisor/host.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/supervisor/host.rs"
+    },
+    {
+      "id": "security",
+      "title": "Security posture, § Temp files (docs/dev/security_posture.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/security_posture.md"
+    }
+  ]
+}

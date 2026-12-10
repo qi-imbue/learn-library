@@ -1,0 +1,213 @@
+{
+  "title": "Step protocol 1: the basic pipeline",
+  "subtitle": "Two steps, in shell and Python, that run only what changed",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "What a step is"
+    },
+    {
+      "caption": "The example"
+    },
+    {
+      "caption": "Setting up"
+    },
+    {
+      "caption": "The first step: shell"
+    },
+    {
+      "caption": "Its config entry"
+    },
+    {
+      "caption": "Check, sync, status"
+    },
+    {
+      "caption": "sync's event stream"
+    },
+    {
+      "caption": "What a step receives"
+    },
+    {
+      "caption": "The three rules"
+    },
+    {
+      "caption": "The outcome line"
+    },
+    {
+      "caption": "What a version must be"
+    },
+    {
+      "caption": "The second step: Python"
+    },
+    {
+      "caption": "Counting and reporting"
+    },
+    {
+      "caption": "Inputs and params"
+    },
+    {
+      "caption": "When a step runs again"
+    },
+    {
+      "caption": "When a step is due"
+    },
+    {
+      "caption": "A change that stops spreading"
+    },
+    {
+      "caption": "code_version"
+    },
+    {
+      "caption": "The pipeline so far"
+    },
+    {
+      "caption": "What the other chapters add"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-a-step-is",
+      "title": "What a step is",
+      "level": 1,
+      "file": "sections/what-a-step-is.md"
+    },
+    {
+      "id": "example",
+      "title": "The example: weekly commit activity",
+      "level": 2,
+      "file": "sections/example.md"
+    },
+    {
+      "id": "setup",
+      "title": "Setting up a data root",
+      "level": 3,
+      "file": "sections/setup.md"
+    },
+    {
+      "id": "first-step",
+      "title": "The first step, in shell",
+      "level": 4,
+      "file": "sections/first-step.md"
+    },
+    {
+      "id": "config-entry",
+      "title": "Its config entry",
+      "level": 5,
+      "file": "sections/config-entry.md"
+    },
+    {
+      "id": "cli",
+      "title": "Check, sync, status",
+      "level": 6,
+      "file": "sections/cli.md"
+    },
+    {
+      "id": "sync-events",
+      "title": "What sync writes to stderr",
+      "level": 7,
+      "file": "sections/sync-events.md"
+    },
+    {
+      "id": "receives",
+      "title": "What a step receives",
+      "level": 8,
+      "file": "sections/receives.md"
+    },
+    {
+      "id": "rules",
+      "title": "The three rules",
+      "level": 9,
+      "file": "sections/rules.md"
+    },
+    {
+      "id": "outcome",
+      "title": "The outcome line",
+      "level": 10,
+      "file": "sections/outcome.md"
+    },
+    {
+      "id": "no-version",
+      "title": "What a version must be",
+      "level": 11,
+      "file": "sections/no-version.md"
+    },
+    {
+      "id": "python",
+      "title": "The second step, in Python",
+      "level": 12,
+      "file": "sections/python.md"
+    },
+    {
+      "id": "python-2",
+      "title": "Counting and reporting",
+      "level": 13,
+      "file": "sections/python-2.md"
+    },
+    {
+      "id": "wiring",
+      "title": "Wiring it: inputs and params",
+      "level": 14,
+      "file": "sections/wiring.md"
+    },
+    {
+      "id": "staleness",
+      "title": "When a step runs again",
+      "level": 15,
+      "file": "sections/staleness.md"
+    },
+    {
+      "id": "due",
+      "title": "When a step is due",
+      "level": 16,
+      "file": "sections/due.md"
+    },
+    {
+      "id": "cutoff",
+      "title": "A change that stops spreading",
+      "level": 17,
+      "file": "sections/cutoff.md"
+    },
+    {
+      "id": "code-version",
+      "title": "Editing the program: code_version",
+      "level": 18,
+      "file": "sections/code-version.md"
+    },
+    {
+      "id": "so-far",
+      "title": "The pipeline so far",
+      "level": 19,
+      "file": "sections/so-far.md"
+    },
+    {
+      "id": "next",
+      "title": "What the other chapters add",
+      "level": 20,
+      "file": "sections/next.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "readme",
+      "title": "The runner's README (datalib/backend/dag/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/README.md"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    }
+  ]
+}

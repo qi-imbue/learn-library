@@ -1,0 +1,294 @@
+{
+  "title": "Step protocol 6: verbs",
+  "subtitle": "Checking params, resetting, upgrading and compacting a step's output",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "Why verbs"
+    },
+    {
+      "caption": "[[programs]]"
+    },
+    {
+      "caption": "A silent mistake"
+    },
+    {
+      "caption": "Answering --check"
+    },
+    {
+      "caption": "check refuses"
+    },
+    {
+      "caption": "The first word, as written"
+    },
+    {
+      "caption": "python3 and sh -c"
+    },
+    {
+      "caption": "An unknown key"
+    },
+    {
+      "caption": "Check warnings"
+    },
+    {
+      "caption": "Reset without --reset"
+    },
+    {
+      "caption": "Resetting the source"
+    },
+    {
+      "caption": "Answering --reset"
+    },
+    {
+      "caption": "After the reset"
+    },
+    {
+      "caption": "When --prepare runs"
+    },
+    {
+      "caption": "weekly.sqlite"
+    },
+    {
+      "caption": "Converting in place"
+    },
+    {
+      "caption": "The converting sync"
+    },
+    {
+      "caption": "The recorded version"
+    },
+    {
+      "caption": "Four answers"
+    },
+    {
+      "caption": "needs_rerun"
+    },
+    {
+      "caption": "Who reruns it"
+    },
+    {
+      "caption": "incompatible"
+    },
+    {
+      "caption": "Why incompatible"
+    },
+    {
+      "caption": "Coming back on"
+    },
+    {
+      "caption": "--collect, --compact"
+    },
+    {
+      "caption": "compact"
+    },
+    {
+      "caption": "Summary"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "title": "Four things you will do to a pipeline",
+      "level": 1,
+      "file": "sections/why.md"
+    },
+    {
+      "id": "programs",
+      "title": "Declaring verbs: [[programs]]",
+      "level": 2,
+      "file": "sections/programs.md"
+    },
+    {
+      "id": "mistake",
+      "title": "A param mistake that runs",
+      "level": 3,
+      "file": "sections/mistake.md"
+    },
+    {
+      "id": "check-code",
+      "title": "Answering --check",
+      "level": 4,
+      "file": "sections/check-code.md"
+    },
+    {
+      "id": "check-run",
+      "title": "datalib-pipeline check",
+      "level": 5,
+      "file": "sections/check-run.md"
+    },
+    {
+      "id": "matching",
+      "title": "Which steps an entry covers",
+      "level": 6,
+      "file": "sections/matching.md"
+    },
+    {
+      "id": "interpreters",
+      "title": "Commands that start with an interpreter",
+      "level": 7,
+      "file": "sections/interpreters.md"
+    },
+    {
+      "id": "key",
+      "title": "Pointing at the key",
+      "level": 8,
+      "file": "sections/key.md"
+    },
+    {
+      "id": "warnings",
+      "title": "Warnings",
+      "level": 9,
+      "file": "sections/warnings.md"
+    },
+    {
+      "id": "reset",
+      "title": "Reset, without the verb",
+      "level": 10,
+      "file": "sections/reset.md"
+    },
+    {
+      "id": "reset-source",
+      "title": "Resetting a step with no inputs",
+      "level": 11,
+      "file": "sections/reset-source.md"
+    },
+    {
+      "id": "reset-verb",
+      "title": "Answering --reset",
+      "level": 12,
+      "file": "sections/reset-verb.md"
+    },
+    {
+      "id": "reset-after",
+      "title": "After a reset with the verb",
+      "level": 13,
+      "file": "sections/reset-after.md"
+    },
+    {
+      "id": "prepare-when",
+      "title": "When --prepare runs",
+      "level": 14,
+      "file": "sections/prepare-when.md"
+    },
+    {
+      "id": "shape",
+      "title": "A new output format",
+      "level": 15,
+      "file": "sections/shape.md"
+    },
+    {
+      "id": "convert",
+      "title": "Converting in place with --prepare",
+      "level": 16,
+      "file": "sections/convert.md"
+    },
+    {
+      "id": "convert-run",
+      "title": "The sync that converts",
+      "level": 17,
+      "file": "sections/convert-run.md"
+    },
+    {
+      "id": "convert-record",
+      "title": "What the runner records",
+      "level": 18,
+      "file": "sections/convert-record.md"
+    },
+    {
+      "id": "answers",
+      "title": "Four answers to --prepare",
+      "level": 19,
+      "file": "sections/answers.md"
+    },
+    {
+      "id": "rerun",
+      "title": "needs_rerun",
+      "level": 20,
+      "file": "sections/rerun.md"
+    },
+    {
+      "id": "rerun-run",
+      "title": "Who runs the step again",
+      "level": 21,
+      "file": "sections/rerun-run.md"
+    },
+    {
+      "id": "refuse",
+      "title": "incompatible: refusing a newer shape",
+      "level": 22,
+      "file": "sections/refuse.md"
+    },
+    {
+      "id": "refuse-why",
+      "title": "Why the failure kind matters",
+      "level": 23,
+      "file": "sections/refuse-why.md"
+    },
+    {
+      "id": "refuse-back",
+      "title": "Turning the step back on",
+      "level": 24,
+      "file": "sections/refuse-back.md"
+    },
+    {
+      "id": "compact",
+      "title": "--collect and --compact",
+      "level": 25,
+      "file": "sections/compact.md"
+    },
+    {
+      "id": "compact-run",
+      "title": "datalib-pipeline compact",
+      "level": 26,
+      "file": "sections/compact-run.md"
+    },
+    {
+      "id": "summary",
+      "title": "The pipeline's verbs",
+      "level": 27,
+      "file": "sections/summary.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "readme",
+      "title": "The runner's README (datalib/backend/dag/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/README.md"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    },
+    {
+      "id": "configlib",
+      "title": "The config's entries (datalib/backend/config/src/lib.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/config/src/lib.rs"
+    },
+    {
+      "id": "configcheck",
+      "title": "Turning a config into the graph (datalib/backend/dag/src/config_check.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/config_check.rs"
+    },
+    {
+      "id": "check",
+      "title": "Running each step's --check (datalib/backend/dag/src/check.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/check.rs"
+    }
+  ]
+}

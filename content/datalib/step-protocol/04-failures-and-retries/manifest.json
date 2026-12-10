@@ -1,0 +1,273 @@
+{
+  "title": "Step protocol 4: failures, retries and hints",
+  "subtitle": "A step that tells the runner which failures to retry",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "When a step fails"
+    },
+    {
+      "caption": "A step that reads a CI service"
+    },
+    {
+      "caption": "The stand-in server"
+    },
+    {
+      "caption": "Its answer: a page of builds"
+    },
+    {
+      "caption": "Fetching a page"
+    },
+    {
+      "caption": "Writing the list"
+    },
+    {
+      "caption": "Its config entry"
+    },
+    {
+      "caption": "Exit codes; data by default"
+    },
+    {
+      "caption": "The failure kinds"
+    },
+    {
+      "caption": "Naming the kind"
+    },
+    {
+      "caption": "rate_limited"
+    },
+    {
+      "caption": "What a retry looks like"
+    },
+    {
+      "caption": "What a retry cannot wait out"
+    },
+    {
+      "caption": "auth"
+    },
+    {
+      "caption": "The hint event"
+    },
+    {
+      "caption": "transient"
+    },
+    {
+      "caption": "Giving up partway"
+    },
+    {
+      "caption": "What is owed"
+    },
+    {
+      "caption": "What a failure committed"
+    },
+    {
+      "caption": "DATALIB_DAG_FAILED_INPUTS"
+    },
+    {
+      "caption": "Reading a failed input"
+    },
+    {
+      "caption": "blocked"
+    },
+    {
+      "caption": "An input with no data"
+    },
+    {
+      "caption": "Each answer, classified"
+    }
+  ],
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "When a step fails",
+      "level": 1,
+      "file": "sections/motivation.md"
+    },
+    {
+      "id": "new-step",
+      "title": "The new step, and the server it reads",
+      "level": 2,
+      "file": "sections/new-step.md"
+    },
+    {
+      "id": "server",
+      "title": "The stand-in server: its failures",
+      "level": 3,
+      "file": "sections/server.md"
+    },
+    {
+      "id": "server-2",
+      "title": "The stand-in server: a page of builds",
+      "level": 4,
+      "file": "sections/server-2.md"
+    },
+    {
+      "id": "fetch",
+      "title": "Fetching a page",
+      "level": 5,
+      "file": "sections/fetch.md"
+    },
+    {
+      "id": "write",
+      "title": "Writing the list",
+      "level": 6,
+      "file": "sections/write.md"
+    },
+    {
+      "id": "config",
+      "title": "Its config entry and first sync",
+      "level": 7,
+      "file": "sections/config.md"
+    },
+    {
+      "id": "unclassified",
+      "title": "A failure with no kind: data",
+      "level": 8,
+      "file": "sections/unclassified.md"
+    },
+    {
+      "id": "kinds",
+      "title": "The failure kinds",
+      "level": 9,
+      "file": "sections/kinds.md"
+    },
+    {
+      "id": "classify",
+      "title": "Naming the kind in the outcome line",
+      "level": 10,
+      "file": "sections/classify.md"
+    },
+    {
+      "id": "rate-limited",
+      "title": "rate_limited: too many requests",
+      "level": 11,
+      "file": "sections/rate-limited.md"
+    },
+    {
+      "id": "retry",
+      "title": "What a retry looks like",
+      "level": 12,
+      "file": "sections/retry.md"
+    },
+    {
+      "id": "retry-limits",
+      "title": "What a retry cannot wait out",
+      "level": 13,
+      "file": "sections/retry-limits.md"
+    },
+    {
+      "id": "auth",
+      "title": "auth: a credential a person must fix",
+      "level": 14,
+      "file": "sections/auth.md"
+    },
+    {
+      "id": "hint",
+      "title": "The hint event",
+      "level": 15,
+      "file": "sections/hint.md"
+    },
+    {
+      "id": "transient",
+      "title": "transient: no answer at all",
+      "level": 16,
+      "file": "sections/transient.md"
+    },
+    {
+      "id": "incomplete",
+      "title": "Giving up partway: incomplete",
+      "level": 17,
+      "file": "sections/incomplete.md"
+    },
+    {
+      "id": "owed",
+      "title": "What is owed",
+      "level": 18,
+      "file": "sections/owed.md"
+    },
+    {
+      "id": "committed",
+      "title": "Reporting what was committed",
+      "level": 19,
+      "file": "sections/committed.md"
+    },
+    {
+      "id": "consumer",
+      "title": "The reader's side: DATALIB_DAG_FAILED_INPUTS",
+      "level": 20,
+      "file": "sections/consumer.md"
+    },
+    {
+      "id": "consumer-run",
+      "title": "Reading a failed input",
+      "level": 21,
+      "file": "sections/consumer-run.md"
+    },
+    {
+      "id": "blocked",
+      "title": "An input that never published: blocked",
+      "level": 22,
+      "file": "sections/blocked.md"
+    },
+    {
+      "id": "no-data",
+      "title": "An input with no data is not a failure",
+      "level": 23,
+      "file": "sections/no-data.md"
+    },
+    {
+      "id": "summary",
+      "title": "Each answer, classified",
+      "level": 24,
+      "file": "sections/summary.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "readme",
+      "title": "The runner's README (datalib/backend/dag/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/README.md"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    },
+    {
+      "id": "outcome",
+      "title": "The outcome line and FailureKind (datalib/backend/step_protocol/src/outcome.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/step_protocol/src/outcome.rs"
+    },
+    {
+      "id": "subprocess",
+      "title": "How the runner reads a step's pipes (datalib/backend/dag/src/subprocess.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/subprocess.rs"
+    },
+    {
+      "id": "runssink",
+      "title": "The run store's writer (datalib/backend/dag/src/runs_sink.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/runs_sink.rs"
+    },
+    {
+      "id": "rfc6585",
+      "title": "RFC 6585: Additional HTTP Status Codes, \u00a74 429 Too Many Requests",
+      "publisher": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc6585#section-4"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "title": "Step protocol 10: the loop, serve and requests",
+  "subtitle": "One long-running process that serves every sync, stop and config edit",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "Why a loop"
+    },
+    {
+      "caption": "Starting point"
+    },
+    {
+      "caption": "A sync is a request"
+    },
+    {
+      "caption": "request_steps"
+    },
+    {
+      "caption": "serve"
+    },
+    {
+      "caption": "A served sync"
+    },
+    {
+      "caption": "Following a request"
+    },
+    {
+      "caption": "serve's events"
+    },
+    {
+      "caption": "runner-lock"
+    },
+    {
+      "caption": "Taking over"
+    },
+    {
+      "caption": "The app's serve"
+    },
+    {
+      "caption": "What wakes the loop"
+    },
+    {
+      "caption": "The FIFOs"
+    },
+    {
+      "caption": "Listening in"
+    },
+    {
+      "caption": "The backstop"
+    },
+    {
+      "caption": "status"
+    },
+    {
+      "caption": "stop"
+    },
+    {
+      "caption": "turn-off, turn-on"
+    },
+    {
+      "caption": "A config edit"
+    },
+    {
+      "caption": "config changed"
+    },
+    {
+      "caption": "The prepare pass"
+    },
+    {
+      "caption": "needs_rerun"
+    },
+    {
+      "caption": "Summary"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why one long-running loop",
+      "level": 1,
+      "file": "sections/why.md"
+    },
+    {
+      "id": "start",
+      "title": "Starting point",
+      "level": 2,
+      "file": "sections/start.md"
+    },
+    {
+      "id": "request",
+      "title": "A sync is a request",
+      "level": 3,
+      "file": "sections/request.md"
+    },
+    {
+      "id": "request-steps",
+      "title": "How each step ended for a request",
+      "level": 4,
+      "file": "sections/request-steps.md"
+    },
+    {
+      "id": "serve",
+      "title": "Holding the loop: serve",
+      "level": 5,
+      "file": "sections/serve.md"
+    },
+    {
+      "id": "served-sync",
+      "title": "A sync that serve runs",
+      "level": 6,
+      "file": "sections/served-sync.md"
+    },
+    {
+      "id": "following",
+      "title": "What a following sync prints",
+      "level": 7,
+      "file": "sections/following.md"
+    },
+    {
+      "id": "serve-events",
+      "title": "serve's stderr events",
+      "level": 8,
+      "file": "sections/serve-events.md"
+    },
+    {
+      "id": "one-loop",
+      "title": "One loop per data root",
+      "level": 9,
+      "file": "sections/one-loop.md"
+    },
+    {
+      "id": "takeover",
+      "title": "When the loop's holder exits mid-sync",
+      "level": 10,
+      "file": "sections/takeover.md"
+    },
+    {
+      "id": "app",
+      "title": "The app runs serve as a child",
+      "level": 11,
+      "file": "sections/app.md"
+    },
+    {
+      "id": "wakes",
+      "title": "What wakes the loop",
+      "level": 12,
+      "file": "sections/wakes.md"
+    },
+    {
+      "id": "listeners",
+      "title": "The listener FIFOs",
+      "level": 13,
+      "file": "sections/listeners.md"
+    },
+    {
+      "id": "listen",
+      "title": "Listening to the announcements",
+      "level": 14,
+      "file": "sections/listen.md"
+    },
+    {
+      "id": "backstop",
+      "title": "Why FIFOs, and the backstop",
+      "level": 15,
+      "file": "sections/backstop.md",
+      "additionalReading": true
+    },
+    {
+      "id": "status",
+      "title": "status against a running loop",
+      "level": 16,
+      "file": "sections/status.md"
+    },
+    {
+      "id": "stop",
+      "title": "Stopping a request",
+      "level": 17,
+      "file": "sections/stop.md"
+    },
+    {
+      "id": "turn-off",
+      "title": "Turning a step off and on",
+      "level": 18,
+      "file": "sections/turn-off.md"
+    },
+    {
+      "id": "config-edit",
+      "title": "Editing config.toml while serve runs",
+      "level": 19,
+      "file": "sections/config-edit.md"
+    },
+    {
+      "id": "config-changed",
+      "title": "When the loop reads the config again",
+      "level": 20,
+      "file": "sections/config-changed.md"
+    },
+    {
+      "id": "prepare",
+      "title": "The prepare pass at the loop's start",
+      "level": 21,
+      "file": "sections/prepare.md"
+    },
+    {
+      "id": "needs-rerun",
+      "title": "When --prepare asks for a rerun",
+      "level": 22,
+      "file": "sections/needs-rerun.md"
+    },
+    {
+      "id": "summary",
+      "title": "Who writes what",
+      "level": 23,
+      "file": "sections/summary.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "readme",
+      "title": "The runner's README (datalib/backend/dag/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/README.md"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    },
+    {
+      "id": "serve-event",
+      "title": "What serve says on stderr (datalib/backend/supervisor_store/src/serve_event.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/supervisor_store/src/serve_event.rs"
+    },
+    {
+      "id": "announce",
+      "title": "Announcements and listeners (datalib/backend/supervisor_store/src/announce.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/supervisor_store/src/announce.rs"
+    },
+    {
+      "id": "round",
+      "title": "The loop, and when it reads the config again (datalib/backend/dag/src/supervisor/round.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/supervisor/round.rs"
+    }
+  ]
+}

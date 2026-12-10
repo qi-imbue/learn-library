@@ -1,0 +1,219 @@
+{
+  "title": "Step protocol 3: problems",
+  "subtitle": "Reporting what a step could not do, without failing the sync",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "Fail or report"
+    },
+    {
+      "caption": "Several repositories"
+    },
+    {
+      "caption": "One bad path"
+    },
+    {
+      "caption": "A problem line"
+    },
+    {
+      "caption": "Its fields"
+    },
+    {
+      "caption": "stage, scope_kind"
+    },
+    {
+      "caption": "outcome, severity"
+    },
+    {
+      "caption": "reason: content"
+    },
+    {
+      "caption": "reason: fetch and run"
+    },
+    {
+      "caption": "A value outside the set"
+    },
+    {
+      "caption": "Where the row lands"
+    },
+    {
+      "caption": "A fixed path keeps its row"
+    },
+    {
+      "caption": "covered"
+    },
+    {
+      "caption": "A failed run"
+    },
+    {
+      "caption": "only"
+    },
+    {
+      "caption": "all_but"
+    },
+    {
+      "caption": "Where a person sees it"
+    },
+    {
+      "caption": "When"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fail-or-report",
+      "title": "Fail or report: what a problem is",
+      "level": 1,
+      "file": "sections/fail-or-report.md"
+    },
+    {
+      "id": "several-repos",
+      "title": "Several repositories",
+      "level": 2,
+      "file": "sections/several-repos.md"
+    },
+    {
+      "id": "one-bad-path",
+      "title": "One bad path fails the sync",
+      "level": 3,
+      "file": "sections/one-bad-path.md"
+    },
+    {
+      "id": "problem-line",
+      "title": "A problem line for the bad path",
+      "level": 4,
+      "file": "sections/problem-line.md"
+    },
+    {
+      "id": "fields",
+      "title": "The problem line's fields",
+      "level": 5,
+      "file": "sections/fields.md"
+    },
+    {
+      "id": "stage-scope",
+      "title": "stage and scope_kind",
+      "level": 6,
+      "file": "sections/stage-scope.md"
+    },
+    {
+      "id": "outcome-severity",
+      "title": "outcome and severity",
+      "level": 7,
+      "file": "sections/outcome-severity.md"
+    },
+    {
+      "id": "reasons-content",
+      "title": "reason: a record's content",
+      "level": 8,
+      "file": "sections/reasons-content.md"
+    },
+    {
+      "id": "reasons-fetch",
+      "title": "reason: fetching, the config and the run",
+      "level": 9,
+      "file": "sections/reasons-fetch.md"
+    },
+    {
+      "id": "bad-value",
+      "title": "A value outside the set",
+      "level": 10,
+      "file": "sections/bad-value.md"
+    },
+    {
+      "id": "where-it-lands",
+      "title": "Where the row lands",
+      "level": 11,
+      "file": "sections/where-it-lands.md"
+    },
+    {
+      "id": "fixed-path",
+      "title": "A fixed path keeps its row",
+      "level": 12,
+      "file": "sections/fixed-path.md"
+    },
+    {
+      "id": "covered",
+      "title": "covered: what a run checked again",
+      "level": 13,
+      "file": "sections/covered.md"
+    },
+    {
+      "id": "failed-run",
+      "title": "A failed run keeps every row",
+      "level": 14,
+      "file": "sections/failed-run.md"
+    },
+    {
+      "id": "only",
+      "title": "covered records, only",
+      "level": 15,
+      "file": "sections/only.md"
+    },
+    {
+      "id": "all-but",
+      "title": "all_but, and the four kinds",
+      "level": 16,
+      "file": "sections/all-but.md"
+    },
+    {
+      "id": "where-seen",
+      "title": "Where a person sees it",
+      "level": 17,
+      "file": "sections/where-seen.md"
+    },
+    {
+      "id": "when",
+      "title": "When each part happens",
+      "level": 18,
+      "file": "sections/when.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "problems_rs",
+      "title": "The problem line and its closed sets (datalib/backend/step_protocol/src/problems.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/step_protocol/src/problems.rs"
+    },
+    {
+      "id": "step_problems",
+      "title": "A step's problems.sqlite and the rules that clear it (datalib/backend/step_problems/src/lib.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/step_problems/src/lib.rs"
+    },
+    {
+      "id": "mutes",
+      "title": "Muting a problem row, and how a count is made (datalib/backend/problem_mutes/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/problem_mutes/README.md"
+    },
+    {
+      "id": "mutes_lib",
+      "title": "Whose count a problem row is in (datalib/backend/problem_mutes/src/lib.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/problem_mutes/src/lib.rs"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    },
+    {
+      "id": "toml",
+      "title": "TOML v1.0.0: strings",
+      "publisher": "toml.io",
+      "url": "https://toml.io/en/v1.0.0#string"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "title": "Step protocol 11: packages",
+  "subtitle": "Publishing the git-activity programs so another library can add them, pinned by hash",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "Why packages"
+    },
+    {
+      "caption": "What a package is"
+    },
+    {
+      "caption": "The package's folder"
+    },
+    {
+      "caption": "The manifest"
+    },
+    {
+      "caption": "step_protocol = 1"
+    },
+    {
+      "caption": "Packing it"
+    },
+    {
+      "caption": "Publishing it"
+    },
+    {
+      "caption": "Looking it up"
+    },
+    {
+      "caption": "The pin in config"
+    },
+    {
+      "caption": "Before it is unpacked"
+    },
+    {
+      "caption": "system/packages/"
+    },
+    {
+      "caption": "What the pin covers"
+    },
+    {
+      "caption": "Updating"
+    },
+    {
+      "caption": "Removing"
+    },
+    {
+      "caption": "The probe"
+    },
+    {
+      "caption": "What the probe prints"
+    },
+    {
+      "caption": "Trust"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "title": "Sharing the steps: packages",
+      "level": 1,
+      "file": "sections/why.md"
+    },
+    {
+      "id": "what",
+      "title": "What a package is",
+      "level": 2,
+      "file": "sections/what.md"
+    },
+    {
+      "id": "layout",
+      "title": "The package's folder",
+      "level": 3,
+      "file": "sections/layout.md"
+    },
+    {
+      "id": "manifest",
+      "title": "datalib-package.toml",
+      "level": 4,
+      "file": "sections/manifest.md"
+    },
+    {
+      "id": "protocol-version",
+      "title": "step_protocol = 1",
+      "level": 5,
+      "file": "sections/protocol-version.md"
+    },
+    {
+      "id": "pack",
+      "title": "Packing it",
+      "level": 6,
+      "file": "sections/pack.md"
+    },
+    {
+      "id": "publish",
+      "title": "Publishing it: the link a person types",
+      "level": 7,
+      "file": "sections/publish.md"
+    },
+    {
+      "id": "server",
+      "title": "Looking it up",
+      "level": 8,
+      "file": "sections/server.md"
+    },
+    {
+      "id": "config",
+      "title": "The pin in config.toml",
+      "level": 9,
+      "file": "sections/config.md"
+    },
+    {
+      "id": "before",
+      "title": "Before it is unpacked",
+      "level": 10,
+      "file": "sections/before.md"
+    },
+    {
+      "id": "install",
+      "title": "Fetching it: system/packages/",
+      "level": 11,
+      "file": "sections/install.md"
+    },
+    {
+      "id": "pin",
+      "title": "What the pin covers",
+      "level": 12,
+      "file": "sections/pin.md"
+    },
+    {
+      "id": "update",
+      "title": "Updating it",
+      "level": 13,
+      "file": "sections/update.md"
+    },
+    {
+      "id": "remove",
+      "title": "Removing it",
+      "level": 14,
+      "file": "sections/remove.md"
+    },
+    {
+      "id": "probe",
+      "title": "A probe for \"Check connection\"",
+      "level": 15,
+      "file": "sections/probe.md"
+    },
+    {
+      "id": "probe-run",
+      "title": "What the probe prints",
+      "level": 16,
+      "file": "sections/probe-run.md"
+    },
+    {
+      "id": "trust",
+      "title": "Trust",
+      "level": 17,
+      "file": "sections/trust.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "packages",
+      "title": "Packages (docs/dev/packages.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/packages.md"
+    },
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "manifest",
+      "title": "The package manifest and its checks (datalib/backend/packages/src/manifest.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/packages/src/manifest.rs"
+    },
+    {
+      "id": "source",
+      "title": "What a person types to name a package (datalib/backend/packages/src/source.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/packages/src/source.rs"
+    },
+    {
+      "id": "httppackages",
+      "title": "The /api/packages routes (datalib/backend/http/src/packages.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/http/src/packages.rs"
+    },
+    {
+      "id": "httpprobe",
+      "title": "The /api/probe routes (datalib/backend/http/src/probe.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/http/src/probe.rs"
+    },
+    {
+      "id": "http",
+      "title": "The API token every route needs (datalib/backend/http/src/auth.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/http/src/auth.rs"
+    },
+    {
+      "id": "issue",
+      "title": "The kinds of trouble a probe reports (datalib/backend/probe/src/issue.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/probe/src/issue.rs"
+    },
+    {
+      "id": "configlib",
+      "title": "The [[packages]] entry and the unpinned-package check (datalib/backend/config/src/lib.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/config/src/lib.rs"
+    },
+    {
+      "id": "uipackages",
+      "title": "How the app writes and updates package entries (datalib/ui/src/config/packages.ts)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/ui/src/config/packages.ts"
+    }
+  ]
+}

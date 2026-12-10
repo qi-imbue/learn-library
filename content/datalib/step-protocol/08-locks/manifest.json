@@ -1,0 +1,247 @@
+{
+  "title": "Step protocol 8: locks and parallelism",
+  "subtitle": "Keeping apart the steps that share what the graph does not show",
+  "dateCreated": "2026-12-10",
+  "tags": [
+    "unread",
+    "datalib"
+  ],
+  "levels": [
+    {
+      "caption": "What the graph does not show"
+    },
+    {
+      "caption": "What this chapter adds"
+    },
+    {
+      "caption": "A tracker step"
+    },
+    {
+      "caption": "Two more counts"
+    },
+    {
+      "caption": "Their config entries"
+    },
+    {
+      "caption": "Seeing what overlapped"
+    },
+    {
+      "caption": "The two default locks"
+    },
+    {
+      "caption": "A sync with the defaults"
+    },
+    {
+      "caption": "A lock of your own"
+    },
+    {
+      "caption": "An undeclared lock"
+    },
+    {
+      "caption": "A sync with the tracker-api lock"
+    },
+    {
+      "caption": "A step that runs alone"
+    },
+    {
+      "caption": "Shared and exclusive"
+    },
+    {
+      "caption": "A sync with an exclusive holder"
+    },
+    {
+      "caption": "Resizing a default lock"
+    },
+    {
+      "caption": "--parallelism"
+    },
+    {
+      "caption": "--parallelism 1"
+    },
+    {
+      "caption": "Locks and the fingerprint"
+    },
+    {
+      "caption": "What decides how many run"
+    }
+  ],
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "What the graph does not show",
+      "level": 1,
+      "file": "sections/motivation.md"
+    },
+    {
+      "id": "adds",
+      "title": "What this chapter adds",
+      "level": 2,
+      "file": "sections/adds.md"
+    },
+    {
+      "id": "fetch-export",
+      "title": "A tracker step",
+      "level": 3,
+      "file": "sections/fetch-export.md"
+    },
+    {
+      "id": "count-by",
+      "title": "Two more counts",
+      "level": 4,
+      "file": "sections/count-by.md"
+    },
+    {
+      "id": "config",
+      "title": "Their config entries",
+      "level": 5,
+      "file": "sections/config.md"
+    },
+    {
+      "id": "timeline",
+      "title": "Seeing what overlapped",
+      "level": 6,
+      "file": "sections/timeline.md"
+    },
+    {
+      "id": "defaults",
+      "title": "The two default locks",
+      "level": 7,
+      "file": "sections/defaults.md"
+    },
+    {
+      "id": "default-run",
+      "title": "A sync with the defaults",
+      "level": 8,
+      "file": "sections/default-run.md"
+    },
+    {
+      "id": "own-lock",
+      "title": "A lock of your own",
+      "level": 9,
+      "file": "sections/own-lock.md"
+    },
+    {
+      "id": "undeclared",
+      "title": "An undeclared lock is rejected",
+      "level": 10,
+      "file": "sections/undeclared.md"
+    },
+    {
+      "id": "own-run",
+      "title": "A sync with the tracker-api lock",
+      "level": 11,
+      "file": "sections/own-run.md"
+    },
+    {
+      "id": "exclusive",
+      "title": "A step that runs alone",
+      "level": 12,
+      "file": "sections/exclusive.md"
+    },
+    {
+      "id": "exclusive-rule",
+      "title": "Shared and exclusive",
+      "level": 13,
+      "file": "sections/exclusive-rule.md"
+    },
+    {
+      "id": "exclusive-run",
+      "title": "A sync with an exclusive holder",
+      "level": 14,
+      "file": "sections/exclusive-run.md"
+    },
+    {
+      "id": "resize",
+      "title": "Resizing a default lock",
+      "level": 15,
+      "file": "sections/resize.md"
+    },
+    {
+      "id": "parallelism",
+      "title": "--parallelism",
+      "level": 16,
+      "file": "sections/parallelism.md"
+    },
+    {
+      "id": "parallelism-one",
+      "title": "--parallelism 1 still runs several steps",
+      "level": 17,
+      "file": "sections/parallelism-one.md"
+    },
+    {
+      "id": "fingerprint",
+      "title": "Locks and the fingerprint",
+      "level": 18,
+      "file": "sections/fingerprint.md",
+      "additionalReading": true
+    },
+    {
+      "id": "summary",
+      "title": "What decides how many run",
+      "level": 19,
+      "file": "sections/summary.md"
+    }
+  ],
+  "sources": [
+    {
+      "id": "protocol",
+      "title": "Writing a step command (docs/dev/step_protocol.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/step_protocol.md"
+    },
+    {
+      "id": "readme",
+      "title": "The runner's README (datalib/backend/dag/README.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/README.md"
+    },
+    {
+      "id": "cli",
+      "title": "datalib-pipeline's commands (datalib/backend/dag/src/cli.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/cli.rs"
+    },
+    {
+      "id": "configmodel",
+      "title": "What a config is made of (docs/dev/config_model.md)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/docs/dev/config_model.md"
+    },
+    {
+      "id": "locks",
+      "title": "The runner's locks (datalib/backend/dag/src/supervisor/locks.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/supervisor/locks.rs"
+    },
+    {
+      "id": "tick",
+      "title": "When a step may start (datalib/backend/dag/src/supervisor/tick.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/supervisor/tick.rs"
+    },
+    {
+      "id": "scheduler",
+      "title": "The runner's --parallelism (datalib/backend/dag/src/scheduler.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/scheduler.rs"
+    },
+    {
+      "id": "configlocks",
+      "title": "What a config says about locks (datalib/backend/config/src/locks.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/config/src/locks.rs"
+    },
+    {
+      "id": "configlib",
+      "title": "Reading and checking a config (datalib/backend/config/src/lib.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/config/src/lib.rs"
+    },
+    {
+      "id": "events",
+      "title": "The runner's event stream (datalib/backend/dag/src/events.rs)",
+      "publisher": "imbue-ai/datalib",
+      "url": "https://github.com/imbue-ai/datalib/blob/main/datalib/backend/dag/src/events.rs"
+    }
+  ]
+}
