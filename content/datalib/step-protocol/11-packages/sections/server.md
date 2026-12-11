@@ -1,9 +1,9 @@
 Looking up and fetching a package is done by the app's server, `datalib-http`; the runner never fetches one. [[cite:packages]] Start it on the data root, with no browser, on a free port:
 
 ```sh
-DATALIB_BIND=127.0.0.1:0 datalib-http ~/dl-demo/root --no-open --url-file ~/dl-demo/url &
-TOKEN=$(cat ~/dl-demo/root/system/api-token)
-BASE=http://127.0.0.1:57333     # the address in ~/dl-demo/url
+DATALIB_BIND=127.0.0.1:0 datalib-http ~/dl-demo --no-open --url-file ~/dl-demo/system/url &
+TOKEN=$(cat ~/dl-demo/system/api-token)
+BASE=http://127.0.0.1:57333     # the address in ~/dl-demo/system/url
 ```
 
 Every route needs the token, sent as `Authorization: Bearer $TOKEN`. [[cite:http]] Then ask it to look the package up:

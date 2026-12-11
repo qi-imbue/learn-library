@@ -4,7 +4,7 @@ The desktop app's server, `datalib-http`, keeps a `datalib-pipeline serve` runni
 $ DATALIB_BIND=127.0.0.1:0 datalib-http . --no-open
 $ pgrep -P 97596 | xargs ps -o pid,ppid,command -p   # 97596: datalib-http
   PID  PPID COMMAND
-97603 97596 …/datalib-pipeline serve /Users/you/dl-demo/root --binary-dir …
+97603 97596 …/datalib-pipeline serve /Users/you/dl-demo --binary-dir …
 $ cat system/runner-lock
 held by pid 97603
 ```

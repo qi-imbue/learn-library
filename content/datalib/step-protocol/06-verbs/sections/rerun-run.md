@@ -8,7 +8,7 @@ What happens next depends on the command that started the loop. [[cite:readme]]
 $ datalib-pipeline compact .
 nothing to give back
 datalib-pipeline: the upgrade is not finished: activity/weekly must run again before this version reads what it wrote. To finish it, run:
-  datalib-pipeline sync /Users/you/dl-demo/root activity/weekly
+  datalib-pipeline sync /Users/you/dl-demo activity/weekly
 $ datalib-pipeline status .
 idle: no open requests, no steps turned off, nothing owed
 ```

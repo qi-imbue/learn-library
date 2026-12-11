@@ -3,7 +3,7 @@ Every event `sync` writes to stderr carries a `ts`: the time the runner wrote th
 - `invocation_start`, written when the runner starts the step's process;
 - `invocation_end`, written when that process has exited.
 
-Save this filter as `~/dl-demo/root/timeline`, and `chmod +x` it:
+Save this filter as `~/dl-demo/system/bin/timeline`, and `chmod +x` it:
 
 ```sh
 #!/bin/sh
@@ -15,7 +15,7 @@ jq -rR 'fromjson? | select(.event == "invocation_start" or .event == "invocation
 Then pipe `sync`'s stderr into it, and send its stdout away:
 
 ```sh
-datalib-pipeline sync . 2>&1 >/dev/null | ./timeline
+datalib-pipeline sync . 2>&1 >/dev/null | system/bin/timeline
 ```
 
 Two steps ran at the same time when one's `start` comes before the other's `end`.

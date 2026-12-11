@@ -1,4 +1,4 @@
-Save this as `~/dl-demo/root/system/bin/git-commits`, and `chmod +x` it:
+Save this as `~/dl-demo/system/bin/git-commits`, and `chmod +x` it:
 
 ```sh
 #!/bin/sh

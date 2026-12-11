@@ -1,7 +1,7 @@
 Change a file in the repository, commit, and sync only the commit activity:
 
 ```text
-$ datalib-pipeline sync . activity/commits 2>&1 >/dev/null | ./timeline
+$ datalib-pipeline sync . activity/commits 2>&1 >/dev/null | system/bin/timeline
 15:50:01.9  start   activity/commits
 15:50:01.9  end     activity/commits
 15:50:01.9  start   activity/churn

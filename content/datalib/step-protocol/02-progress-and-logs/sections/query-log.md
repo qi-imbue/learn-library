@@ -1,7 +1,7 @@
 The lines of `activity/weekly`'s newest invocation, with the process that wrote each:
 
 ```sh
-sqlite3 -header -column ~/dl-demo/root/system/runs/runs.sqlite "
+sqlite3 -header -column ~/dl-demo/system/runs/runs.sqlite "
   SELECT l.seq, p.process, l.level, l.stream, l.msg
     FROM log l JOIN processes p USING (process_id)
    WHERE l.invocation_id = (SELECT invocation_id FROM invocations

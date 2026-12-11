@@ -9,10 +9,10 @@ python3 -c 'import tempfile; print(tempfile.mkstemp()[1])'
 ```
 
 ```text
-TMPDIR=/Users/you/dl-demo/root/system/tmp
+TMPDIR=/Users/you/dl-demo/system/tmp
 /var/folders/…/T/tmp.h9Q7lrLrvE
-/Users/you/dl-demo/root/system/tmp/x.qxaAHm
-/Users/you/dl-demo/root/system/tmp/tmpz9aztug0
+/Users/you/dl-demo/system/tmp/x.qxaAHm
+/Users/you/dl-demo/system/tmp/tmpz9aztug0
 ```
 
 - macOS's `mktemp` ignores `TMPDIR`. Name the path instead: `mktemp "$TMPDIR/x.XXXXXX"`. [[cite:protocol]]

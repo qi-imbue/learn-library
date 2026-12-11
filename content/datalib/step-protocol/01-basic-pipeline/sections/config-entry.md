@@ -1,4 +1,4 @@
-Append to `~/dl-demo/root/config.toml`, with the path of any git repository you have:
+Append to `~/dl-demo/config.toml`, with the path of any git repository you have:
 
 ```toml
 [[groups]]

@@ -1,4 +1,4 @@
-The examples in this chapter talk to a small HTTP server on this machine, standing in for an API that needs a token. Save it as `~/dl-demo/token-server.py` and run it in a second terminal:
+The examples in this chapter talk to a small HTTP server on this machine, standing in for an API that needs a token. Save it as `~/dl-demo/system/bin/token-server.py`, beside the step scripts, and run it in a second terminal:
 
 ```python
 #!/usr/bin/env python3

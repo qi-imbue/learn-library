@@ -1,4 +1,4 @@
-Start from chapter 1's pipeline, in `~/dl-demo/root`. `datalib-step` ships the Markdown source, and can append its config for you:
+Start from chapter 1's pipeline, in `~/dl-demo`. `datalib-step` ships the Markdown source, and can append its config for you:
 
 ```text
 $ datalib-step examples markdown --append config.toml --ingest-only

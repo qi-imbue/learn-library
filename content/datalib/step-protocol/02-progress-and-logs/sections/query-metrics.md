@@ -1,7 +1,7 @@
 The metrics of `activity/commits`'s newest invocation:
 
 ```sh
-sqlite3 -header -column ~/dl-demo/root/system/runs/runs.sqlite "
+sqlite3 -header -column ~/dl-demo/system/runs/runs.sqlite "
   SELECT name, value FROM invocation_metrics
    WHERE invocation_id = (SELECT invocation_id FROM invocations
                            WHERE step = 'activity/commits'

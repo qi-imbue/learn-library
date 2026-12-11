@@ -1,7 +1,7 @@
 Commit to the repository, then sync with the config as it stands, where no step names a lock:
 
 ```text
-$ datalib-pipeline sync . 2>&1 >/dev/null | ./timeline
+$ datalib-pipeline sync . 2>&1 >/dev/null | system/bin/timeline
 15:49:48.9  start   tracker/pages
 15:49:48.9  start   tracker/tickets
 15:49:48.9  start   activity/commits

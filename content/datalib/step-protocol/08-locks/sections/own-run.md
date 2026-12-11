@@ -1,7 +1,7 @@
 With the `tracker-api` lock declared and named on both tracker steps, commit and sync again:
 
 ```text
-$ datalib-pipeline sync . 2>&1 >/dev/null | ./timeline
+$ datalib-pipeline sync . 2>&1 >/dev/null | system/bin/timeline
 15:49:51.1  start   tracker/pages
 15:49:51.1  start   activity/commits
 15:49:51.2  end     activity/commits

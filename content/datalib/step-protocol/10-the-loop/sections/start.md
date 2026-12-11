@@ -1,4 +1,4 @@
-Start from chapter 1's pipeline in `~/dl-demo/root`:
+Start from chapter 1's pipeline in `~/dl-demo`:
 
 - `activity/commits` runs `git-commits`, which writes `commits.tsv` and reports `HEAD` as its version;
 - `activity/weekly` runs `weekly-activity`, which counts commits per ISO week into `weekly.tsv`.
@@ -9,7 +9,7 @@ Open two terminals. In each, put the binaries on `PATH` and work from the data r
 
 ```sh
 export PATH="$HOME/src/datalib/bazel-bin/datalib/backend/bin:$PATH"
-cd ~/dl-demo/root
+cd ~/dl-demo
 ```
 
 The runner keeps its record in plain SQLite files, so the `sqlite3` shell that ships with macOS reads them. [[cite:readme]]

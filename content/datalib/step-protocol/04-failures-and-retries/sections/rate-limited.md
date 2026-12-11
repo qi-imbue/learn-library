@@ -14,5 +14,5 @@ Any other HTTP error is re-raised, and stays `data`.
 **To trigger it**, restart the server with no requests to give:
 
 ```sh
-python3 ~/dl-demo/ci-server --quota 0
+python3 ~/dl-demo/system/bin/ci-server --quota 0
 ```

@@ -10,7 +10,7 @@ A service answers `401 Unauthorized` to a token it does not accept. A retry send
 **To trigger it**, start the server with a token, and give the step a different one through the variable that `token_env_var` names:
 
 ```text
-$ python3 ~/dl-demo/ci-server --token s3cret         # second terminal
+$ python3 ~/dl-demo/system/bin/ci-server --token s3cret         # second terminal
 $ CI_TOKEN=wrong datalib-pipeline sync . activity/builds 2>sync.err
 activity/builds                  failed (auth): step activity/builds exited with exit status: 1: HTTP 401 from http://127.0.0.1:8321
 ```

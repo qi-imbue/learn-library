@@ -1,7 +1,7 @@
 A following `sync` also tries the lock again whenever anything is announced, the lock's release included. [[cite:readme]] To see it, add `sleep 20` after `set -e` in `git-commits`, start `serve`, `sync` in terminal 2, and press Ctrl-C in terminal 1 while `activity/commits` sleeps. Terminal 2, abridged:
 
 ```text
-datalib-pipeline: the loop on /Users/you/dl-demo/root is already running (held by pid 867); following request 01a26073-c1c1-… there
+datalib-pipeline: the loop on /Users/you/dl-demo is already running (held by pid 867); following request 01a26073-c1c1-… there
 {"event":"run_plan","steps":[…]}
 {"event":"invocation_start","step":"activity/weekly","verb":"prepare",…}
 …

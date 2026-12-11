@@ -2,7 +2,7 @@ In terminal 2, sync as before:
 
 ```text
 $ datalib-pipeline sync .
-datalib-pipeline: the loop on /Users/you/dl-demo/root is already running (held by pid 85838); following request 01a26070-87e3-7764-b385-9059e0a757ed there
+datalib-pipeline: the loop on /Users/you/dl-demo is already running (held by pid 85838); following request 01a26070-87e3-7764-b385-9059e0a757ed there
 datalib-pipeline: request 01a26070-87e3-7764-b385-9059e0a757ed: done
 activity/commits                 succeeded, output unchanged
 activity/weekly                  skipped_up_to_date

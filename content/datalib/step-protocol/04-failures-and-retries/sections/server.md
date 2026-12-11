@@ -1,4 +1,4 @@
-Save the server anywhere, say as `~/dl-demo/ci-server`, and run it in a second terminal with `python3 ~/dl-demo/ci-server`. Its first part reads the flags and answers the failures:
+Save the server as `~/dl-demo/system/bin/ci-server`, beside the step scripts, and run it in a second terminal with `python3 ~/dl-demo/system/bin/ci-server`. No step names it, so the runner never starts it. Its first part reads the flags and answers the failures:
 
 ```python
 #!/usr/bin/env python3

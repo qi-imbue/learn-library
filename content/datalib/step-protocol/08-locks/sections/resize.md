@@ -7,7 +7,7 @@ slots = 2
 ```
 
 ```text
-$ datalib-pipeline sync . activity/commits 2>&1 >/dev/null | ./timeline
+$ datalib-pipeline sync . activity/commits 2>&1 >/dev/null | system/bin/timeline
 15:50:06.1  start   activity/commits
 15:50:06.1  end     activity/commits
 15:50:06.1  start   activity/churn

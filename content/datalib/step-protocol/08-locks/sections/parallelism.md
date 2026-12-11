@@ -1,7 +1,7 @@
 `sync` takes `--parallelism N`. It sets both default locks, `network` and `cpu`, to N slots, over whatever the config says. [[cite:readme]] With the `cpu` entry above still at 2 slots:
 
 ```text
-$ datalib-pipeline sync . activity/commits --parallelism 3 2>&1 >/dev/null | ./timeline
+$ datalib-pipeline sync . activity/commits --parallelism 3 2>&1 >/dev/null | system/bin/timeline
 15:50:10.3  start   activity/commits
 15:50:10.4  end     activity/commits
 15:50:10.4  start   activity/churn
