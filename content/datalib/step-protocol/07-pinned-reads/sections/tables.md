@@ -3,7 +3,10 @@
 The table this chapter reads, checked with the reader from the data root:
 
 ```text
-$ ~/dl-demo/venv/bin/python - <<'EOF'
+$ uv run - <<'EOF'
+# /// script
+# dependencies = ["imbue-datalib-reader==0.61.0"]
+# ///
 from datalib_reader import Store
 with Store("markdown/ingest/entities.doltlite_db") as store:
     print(store.query("SELECT * FROM markdown_files LIMIT 1").columns)

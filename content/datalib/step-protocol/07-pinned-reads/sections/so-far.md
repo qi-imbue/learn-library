@@ -24,7 +24,7 @@ command = "notes-import /Users/you/notes"
 
 [[steps]]
 id = "notes/backlinks"
-command = "/Users/you/dl-demo/venv/bin/python system/bin/backlinks"
+command = "backlinks"
 inputs = ["notes/import"]
 reads = "pinned"
 start = "after_inputs_settle"

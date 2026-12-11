@@ -298,6 +298,13 @@ Write files into `~/on/learn-from-scratch/content/<area>/.../<topic>/` following
 - **Pretty-print example JSON and code — never dump it as one compact line.** A multi-key
   object squashed onto one line is hard to scan even in a code fence; format it the way a
   code formatter would, one key per line, indented.
+- **A Python script with third-party dependencies declares them inline and runs with `uv`.**
+  Put a PEP 723 block at its top (`# /// script`, `# dependencies = ["pkg==1.2.3"]`,
+  `# ///`), pinned, and run it with `uv run --script file.py`; a saved, executable script
+  takes the shebang `#!/usr/bin/env -S uv run --script`, and a heredoc snippet is
+  `uv run - <<'EOF'` with the same block inside. Never have the reader make a virtual
+  environment or `pip install`. A script that uses only the standard library keeps a plain
+  `#!/usr/bin/env python3`. Run every such script this way while verifying.
 
 #### Diagrams & visuals
 

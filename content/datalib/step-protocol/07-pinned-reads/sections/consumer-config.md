@@ -7,11 +7,11 @@ name = "Note links"
 
 [[steps]]
 id = "notes/backlinks"
-command = "/Users/you/dl-demo/venv/bin/python system/bin/backlinks"
+command = "backlinks"
 inputs = ["markdown/ingest"]
 ```
 
-`command` runs the virtual environment's Python, which has the reader. The script's path is relative to the data root, the step's working directory. [[cite:protocol]]
+`command` names the script alone, as chapter 1's `weekly-activity` did, since `system/bin/` is on every step's `PATH`. [[cite:protocol]] The first sync takes a few seconds longer, while uv downloads the reader.
 
 ```text
 $ datalib-pipeline sync . markdown/ingest 2>/dev/null
